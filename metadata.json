@@ -1,0 +1,6 @@
+{
+  "name": "Anatomica — Interactive Human Anatomy & Health Atlas",
+  "description": "Educational full-body, mammary, vulvar, and pelvic anatomy atlas with multi-layer vector plates, physiological simulators, and interactive clinical health overlays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
